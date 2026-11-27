@@ -28,7 +28,7 @@ The package integrity check is:
 python validate_package.py
 ```
 ## Evidence boundary
-The toy model demonstrates an observable separation under an externally controlled criterion intervention. It does not identify a unique biological mechanism or establish action-contingent inner-critic causality. LIVE-CAT is a digital trajectory proxy. A neural interface is a conditional measurement route that requires incremental information, causal utility, matched controls, and transfer beyond behavioural, synthetic, and replay baselines.
+The accompanying toy simulation is a constructive illustration: under a manually injected criterion signal, criterion-state updates and forecast updates can produce different action rankings while other simulated quantities are held fixed. This simulation is not empirical evidence and does not identify a biological mechanism or establish action-contingent inner-critic causality. LIVE-CAT denotes a proposed digital trajectory proxy rather than a measured neural signal. Neural interfaces are discussed only as a conditional future measurement route. No neural-interface, benchmark, or capability result is reported here.
 ## Citation
 If you use this repository, cite the Zenodo record:
 
